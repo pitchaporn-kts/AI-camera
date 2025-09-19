@@ -1,0 +1,2 @@
+Place Leaflet default marker images here to avoid 404s. This file is a placeholder.
+
